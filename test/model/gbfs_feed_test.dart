@@ -100,19 +100,18 @@ void main() {
     });
 
     test('decodes an unmodelled release under its major newest rules', () {
-      // 3.1-RC3 exists upstream. Decoding it as 3.0 is right far more often than
+      // 3.3-RC1 is unmodelled. Decoding it as 3.2 is right far more often than
       // refusing to decode it at all, and declaredVersion keeps the truth.
-      expect(resolveVersion('3.1-RC3'), GbfsVersion.v3_0);
-      expect(resolveVersion('3.1'), GbfsVersion.v3_0);
-      expect(resolveVersion('3.9'), GbfsVersion.v3_0);
+      expect(resolveVersion('3.3-RC1'), GbfsVersion.v3_2);
+      expect(resolveVersion('3.9'), GbfsVersion.v3_2);
       expect(resolveVersion('2.9'), GbfsVersion.v2_3);
       expect(resolveVersion('1.9'), GbfsVersion.v1_1);
     });
 
     test('records the fallback rather than absorbing it', () {
-      final feed = decode(v2Envelope(version: '3.1-RC3'));
-      expect(feed.version, GbfsVersion.v3_0);
-      expect(feed.declaredVersion, '3.1-RC3');
+      final feed = decode(v2Envelope(version: '3.3-RC1'));
+      expect(feed.version, GbfsVersion.v3_2);
+      expect(feed.declaredVersion, '3.3-RC1');
       expect(
         feed.isExactVersion,
         isFalse,

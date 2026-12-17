@@ -14,7 +14,9 @@ enum GbfsVersion implements Comparable<GbfsVersion> {
   v2_1(2, 1),
   v2_2(2, 2),
   v2_3(2, 3),
-  v3_0(3, 0);
+  v3_0(3, 0),
+  v3_1(3, 1),
+  v3_2(3, 2);
 
   const GbfsVersion(this.major, this.minor);
 

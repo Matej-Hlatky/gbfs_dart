@@ -32,7 +32,7 @@ class GbfsFeed<T> {
   /// The GBFS version whose rules were used to decode this feed.
   ///
   /// For a feed announcing a release this package does not model but whose major
-  /// version it does — a `3.1-RC3` feed, say — this is the newest known member of
+  /// version it does — a `3.3-RC1` feed, say — this is the newest known member of
   /// that major, and [declaredVersion] holds what the feed actually said.
   final GbfsVersion version;
 

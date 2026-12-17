@@ -2,7 +2,7 @@
 //
 // Regenerate with: dart run tool/generate_systems.dart
 // Source: https://raw.githubusercontent.com/MobilityData/gbfs/master/systems.csv
-// Systems: 1277
+// Systems: 1291
 
 import 'gbfs_system.dart';
 import 'gbfs_version.dart';
@@ -67,15 +67,6 @@ const List<GbfsSystem> gbfsSystems = [
     autoDiscoveryUrl:
         'https://gbfs.api.ridedott.com/public/v2/sharjah/gbfs.json',
     supportedVersions: [GbfsVersion.v2_3],
-  ),
-  GbfsSystem(
-    countryCode: 'AE',
-    name: 'Yaldi',
-    location: 'Dubai',
-    systemId: '511',
-    url: 'https://yaldi.ae/',
-    autoDiscoveryUrl: 'https://yaldi.rideatom.com/gbfs/511/v3.0/gbfs',
-    supportedVersions: [GbfsVersion.v2_2, GbfsVersion.v3_0],
   ),
   GbfsSystem(
     countryCode: 'AR',
@@ -223,6 +214,15 @@ const List<GbfsSystem> gbfsSystems = [
     autoDiscoveryUrl:
         'https://gbfs.nextbike.net/maps/gbfs/v2/nextbike_wr/gbfs.json',
     supportedVersions: [GbfsVersion.v2_3],
+  ),
+  GbfsSystem(
+    countryCode: 'AU',
+    name: 'Flamingo Sydney',
+    location: 'Sydney',
+    systemId: 'flamingo_sydney',
+    url: 'https://rideflamingo.com',
+    autoDiscoveryUrl: 'https://data.rideflamingo.com/gbfs/3/sydney/gbfs.json',
+    supportedVersions: [GbfsVersion.v2_3, GbfsVersion.v3_1],
   ),
   GbfsSystem(
     countryCode: 'BA',
@@ -571,12 +571,32 @@ const List<GbfsSystem> gbfsSystems = [
   ),
   GbfsSystem(
     countryCode: 'BE',
-    name: 'VOI Antwerp',
+    name: 'Voi Antwerp',
     location: 'Antwerp',
     systemId: 'voi_Antwerp',
     url: 'https://www.voi.com/',
     autoDiscoveryUrl:
+        'https://api.voiapp.io/gbfs/be/7a4cb689-a2ee-409d-a5fe-49d2e8d50717/v2/335/gbfs.json',
+    supportedVersions: [GbfsVersion.v2_3],
+  ),
+  GbfsSystem(
+    countryCode: 'BE',
+    name: 'Voi Belgium',
+    location: 'Belgium',
+    systemId: 'voiscooters.com',
+    url: 'https://www.voi.com/',
+    autoDiscoveryUrl:
         'https://api.voiapp.io/gbfs/be/7a4cb689-a2ee-409d-a5fe-49d2e8d50717/v2/gbfs.json',
+    supportedVersions: [GbfsVersion.v2_3],
+  ),
+  GbfsSystem(
+    countryCode: 'BE',
+    name: 'Voi Brussels',
+    location: 'Brussels',
+    systemId: 'voi_Brussels',
+    url: 'https://www.voi.com/',
+    autoDiscoveryUrl:
+        'https://api.voiapp.io/gbfs/be/7a4cb689-a2ee-409d-a5fe-49d2e8d50717/v2/253/gbfs.json',
     supportedVersions: [GbfsVersion.v2_3],
   ),
   GbfsSystem(
@@ -845,8 +865,8 @@ const List<GbfsSystem> gbfsSystems = [
     systemId: 'Mobibikes_CA_Vancouver',
     url: 'https://www.mobibikes.ca/',
     autoDiscoveryUrl:
-        'https://gbfs.kappa.fifteen.eu/gbfs/2.2/mobi/en/gbfs.json',
-    supportedVersions: [GbfsVersion.v2_2],
+        'https://gbfs.kappa.fifteen.eu/gbfs/3.0/mobi/en/gbfs.json',
+    supportedVersions: [GbfsVersion.v2_2, GbfsVersion.v2_3, GbfsVersion.v3_0],
   ),
   GbfsSystem(
     countryCode: 'CA',
@@ -2240,6 +2260,16 @@ const List<GbfsSystem> gbfsSystems = [
   ),
   GbfsSystem(
     countryCode: 'DE',
+    name: 'Dott Friedrichshafen',
+    location: 'Friedrichshafen',
+    systemId: 'dott-friedrichshafen',
+    url: 'https://ridedott.com/',
+    autoDiscoveryUrl:
+        'https://gbfs.api.ridedott.com/public/v2/friedrichshafen/gbfs.json',
+    supportedVersions: [GbfsVersion.v2_3],
+  ),
+  GbfsSystem(
+    countryCode: 'DE',
     name: 'Dott Hannover',
     location: 'Hannover',
     systemId: 'dott-hannover',
@@ -2280,6 +2310,16 @@ const List<GbfsSystem> gbfsSystems = [
   ),
   GbfsSystem(
     countryCode: 'DE',
+    name: 'Dott Karlsruhe',
+    location: 'Karlsruhe',
+    systemId: 'dott-karlsruhe',
+    url: 'https://ridedott.com/',
+    autoDiscoveryUrl:
+        'https://gbfs.api.ridedott.com/public/v2/karlsruhe/gbfs.json',
+    supportedVersions: [GbfsVersion.v2_3],
+  ),
+  GbfsSystem(
+    countryCode: 'DE',
     name: 'Dott Langenfeld',
     location: 'Langenfeld',
     systemId: 'dott-langenfeld',
@@ -2296,6 +2336,16 @@ const List<GbfsSystem> gbfsSystems = [
     url: 'https://ridedott.com/',
     autoDiscoveryUrl:
         'https://gbfs.api.ridedott.com/public/v2/leipzig/gbfs.json',
+    supportedVersions: [GbfsVersion.v2_3],
+  ),
+  GbfsSystem(
+    countryCode: 'DE',
+    name: 'Dott Ludwigsburg',
+    location: 'Ludwigsburg',
+    systemId: 'dott-ludwigsburg',
+    url: 'https://ridedott.com/',
+    autoDiscoveryUrl:
+        'https://gbfs.api.ridedott.com/public/v2/ludwigsburg/gbfs.json',
     supportedVersions: [GbfsVersion.v2_3],
   ),
   GbfsSystem(
@@ -2384,8 +2434,8 @@ const List<GbfsSystem> gbfsSystems = [
     location: 'Aachen',
     systemId: 'esel_ac',
     url: 'https://esel.ac/',
-    autoDiscoveryUrl: 'https://di.esel.ac/gbfs/gbfs.json',
-    supportedVersions: [GbfsVersion.v2_1],
+    autoDiscoveryUrl: 'https://esel.ac/gbfs/gbfs.json',
+    supportedVersions: [GbfsVersion.v3_2],
   ),
   GbfsSystem(
     countryCode: 'DE',
@@ -3161,8 +3211,8 @@ const List<GbfsSystem> gbfsSystems = [
     systemId: 'swabi',
     url: 'https://swabi.eu/',
     autoDiscoveryUrl:
-        'https://gbfs.partners.fifteen.eu/gbfs/2.2/swabi/en/gbfs.json',
-    supportedVersions: [GbfsVersion.v2_2],
+        'https://gbfs.partners.fifteen.eu/gbfs/3.0/swabi/en/gbfs.json',
+    supportedVersions: [GbfsVersion.v2_2, GbfsVersion.v2_3, GbfsVersion.v3_0],
   ),
   GbfsSystem(
     countryCode: 'DE',
@@ -3173,6 +3223,16 @@ const List<GbfsSystem> gbfsSystems = [
         'https://www.swu.de/privatkunden/produkte-leistungen/mobilitaet/swu2go',
     autoDiscoveryUrl: 'https://ixsi.swu.de/gbfs.json',
     supportedVersions: [GbfsVersion.v2_0],
+  ),
+  GbfsSystem(
+    countryCode: 'DE',
+    name: 'Szabo Mobility',
+    location: 'Wertheim',
+    systemId: 'szabo_mobility',
+    url: 'https://www.szabo.de/carsharing-privat',
+    autoDiscoveryUrl:
+        'https://api.mobidata-bw.de/sharing/gbfs/v3/szabo_mobility/gbfs',
+    supportedVersions: [GbfsVersion.v2_3, GbfsVersion.v3_0],
   ),
   GbfsSystem(
     countryCode: 'DE',
@@ -3223,6 +3283,16 @@ const List<GbfsSystem> gbfsSystems = [
     autoDiscoveryUrl:
         'https://gbfs.nextbike.net/maps/gbfs/v2/nextbike_dv/gbfs.json',
     supportedVersions: [GbfsVersion.v2_3],
+  ),
+  GbfsSystem(
+    countryCode: 'DE',
+    name: 'VCD Carsharing Aschaffenburg',
+    location: 'Aschaffenburg',
+    systemId: 'moqo_team_277065271',
+    url: 'https://vcd-carsharing.de/',
+    autoDiscoveryUrl:
+        'https://portal.moqo.de/api/data_sharing/7nFoN9f8iX1yFHR4oQa5omHk/gbfs',
+    supportedVersions: [GbfsVersion.v3_0],
   ),
   GbfsSystem(
     countryCode: 'DE',
@@ -4358,8 +4428,8 @@ const List<GbfsSystem> gbfsSystems = [
     systemId: 'mugibike_vitoria',
     url: 'https://www.mugibike.eus',
     autoDiscoveryUrl:
-        'https://gbfs.partners.fifteen.eu/gbfs/2.2/vitoria/en/gbfs.json',
-    supportedVersions: [GbfsVersion.v2_2],
+        'https://gbfs.partners.fifteen.eu/gbfs/3.0/vitoria/en/gbfs.json',
+    supportedVersions: [GbfsVersion.v2_2, GbfsVersion.v2_3, GbfsVersion.v3_0],
   ),
   GbfsSystem(
     countryCode: 'ES',
@@ -4457,8 +4527,8 @@ const List<GbfsSystem> gbfsSystems = [
     systemId: 'citybikes_helsinki',
     url: 'https://www.hsl.fi/en/citybikes',
     autoDiscoveryUrl:
-        'https://gbfs.theta.fifteen.eu/gbfs/2.2/helsinki/en/gbfs.json',
-    supportedVersions: [GbfsVersion.v2_2],
+        'https://gbfs.theta.fifteen.eu/gbfs/3.0/helsinki/en/gbfs.json',
+    supportedVersions: [GbfsVersion.v2_2, GbfsVersion.v2_3, GbfsVersion.v3_0],
   ),
   GbfsSystem(
     countryCode: 'FI',
@@ -4644,8 +4714,8 @@ const List<GbfsSystem> gbfsSystems = [
     systemId: 'auray-quiberon',
     url: 'https://www.auray-quiberon.fr/',
     autoDiscoveryUrl:
-        'https://gbfs.partners.fifteen.eu/gbfs/auray-quiberon/gbfs.json',
-    supportedVersions: [GbfsVersion.v2_2],
+        'https://gbfs.partners.fifteen.eu/gbfs/3.0/auray-quiberon/en/gbfs.json',
+    supportedVersions: [GbfsVersion.v2_2, GbfsVersion.v2_3, GbfsVersion.v3_0],
   ),
   GbfsSystem(
     countryCode: 'FR',
@@ -4673,8 +4743,8 @@ const List<GbfsSystem> gbfsSystems = [
     systemId: 'auxrmlevelo',
     url: 'https://auxrmlevelo.com/fr/',
     autoDiscoveryUrl:
-        'https://gbfs.partners.fifteen.eu/gbfs/2.2/auxerre/en/gbfs.json',
-    supportedVersions: [GbfsVersion.v2_2],
+        'https://gbfs.partners.fifteen.eu/gbfs/3.0/auxerre/en/gbfs.json',
+    supportedVersions: [GbfsVersion.v2_2, GbfsVersion.v2_3, GbfsVersion.v3_0],
   ),
   GbfsSystem(
     countryCode: 'FR',
@@ -4859,8 +4929,8 @@ const List<GbfsSystem> gbfsSystems = [
     systemId: 'brennus_a_velo_sens',
     url: 'https://www.ville-sens.fr/',
     autoDiscoveryUrl:
-        'https://gbfs.partners.fifteen.eu/gbfs/2.2/sens/en/gbfs.json',
-    supportedVersions: [GbfsVersion.v2_2],
+        'https://gbfs.partners.fifteen.eu/gbfs/3.0/sens/en/gbfs.json',
+    supportedVersions: [GbfsVersion.v2_2, GbfsVersion.v2_3, GbfsVersion.v3_0],
   ),
   GbfsSystem(
     countryCode: 'FR',
@@ -5152,6 +5222,16 @@ const List<GbfsSystem> gbfsSystems = [
     url: 'https://ridedott.com',
     autoDiscoveryUrl:
         'https://gbfs.api.ridedott.com/public/v2/bordeaux/gbfs.json',
+    supportedVersions: [GbfsVersion.v2_3],
+  ),
+  GbfsSystem(
+    countryCode: 'FR',
+    name: 'Dott Bourgoin-Jallieu',
+    location: 'Bourgoin-Jallieu',
+    systemId: 'dott-bourgoin-jallieu',
+    url: 'https://ridedott.com',
+    autoDiscoveryUrl:
+        'https://gbfs.api.ridedott.com/public/v2/bourgoin-jallieu/gbfs.json',
     supportedVersions: [GbfsVersion.v2_3],
   ),
   GbfsSystem(
@@ -6137,8 +6217,8 @@ const List<GbfsSystem> gbfsSystems = [
     url:
         'https://www.eurometropolemetz.eu/a-la-une/une/graoulib-la-location-de-velos-electriques-en-libre-service',
     autoDiscoveryUrl:
-        'https://gbfs.partners.fifteen.eu/gbfs/2.2/metz/en/gbfs.json',
-    supportedVersions: [GbfsVersion.v2_2],
+        'https://gbfs.graoulib.fifteen.eu/gbfs/3.0/metz/en/gbfs.json',
+    supportedVersions: [GbfsVersion.v2_2, GbfsVersion.v2_3, GbfsVersion.v3_0],
   ),
   GbfsSystem(
     countryCode: 'FR',
@@ -6157,8 +6237,8 @@ const List<GbfsSystem> gbfsSystems = [
     systemId: 'idecycle_pau',
     url: 'https://gbfs.partners.fifteen.eu',
     autoDiscoveryUrl:
-        'https://gbfs.partners.fifteen.eu/gbfs/2.2/pau/en/gbfs.json',
-    supportedVersions: [GbfsVersion.v2_2],
+        'https://gbfs.partners.fifteen.eu/gbfs/3.0/pau/en/gbfs.json',
+    supportedVersions: [GbfsVersion.v2_2, GbfsVersion.v2_3, GbfsVersion.v3_0],
   ),
   GbfsSystem(
     countryCode: 'FR',
@@ -6251,8 +6331,8 @@ const List<GbfsSystem> gbfsSystems = [
     systemId: 'levelo_inurba_marseille',
     url: 'https://levelo.ampmetropole.fr',
     autoDiscoveryUrl:
-        'https://gbfs.omega.fifteen.eu/gbfs/2.2/marseille/en/gbfs.json',
-    supportedVersions: [GbfsVersion.v2_2],
+        'https://gbfs.omega.fifteen.eu/gbfs/3.0/marseille/en/gbfs.json',
+    supportedVersions: [GbfsVersion.v2_2, GbfsVersion.v2_3, GbfsVersion.v3_0],
   ),
   GbfsSystem(
     countryCode: 'FR',
@@ -6400,8 +6480,8 @@ const List<GbfsSystem> gbfsSystems = [
     systemId: 'montenvelo_mont_blanc',
     url: 'https://montenvelo.fr/',
     autoDiscoveryUrl:
-        'https://gbfs.partners.fifteen.eu/gbfs/2.2/mont_blanc/en/gbfs.json',
-    supportedVersions: [GbfsVersion.v2_2],
+        'https://gbfs.partners.fifteen.eu/gbfs/3.0/mont_blanc/en/gbfs.json',
+    supportedVersions: [GbfsVersion.v2_2, GbfsVersion.v2_3, GbfsVersion.v3_0],
   ),
   GbfsSystem(
     countryCode: 'FR',
@@ -6684,6 +6764,15 @@ const List<GbfsSystem> gbfsSystems = [
   ),
   GbfsSystem(
     countryCode: 'FR',
+    name: 'Rémi Autopartage',
+    location: 'Centre-Val de loire',
+    systemId: 'clem-remi',
+    url: 'https://remiautopartage.clem.mobi/',
+    autoDiscoveryUrl: 'https://gbfs.clem.mobi/remi/gbfs.json',
+    supportedVersions: [GbfsVersion.v3_0],
+  ),
+  GbfsSystem(
+    countryCode: 'FR',
     name: 'Semo Vélo',
     location: 'Louviers',
     systemId: 'semo',
@@ -6707,8 +6796,8 @@ const List<GbfsSystem> gbfsSystems = [
     systemId: 'ti_velo',
     url: 'https://www.landerneau.bzh',
     autoDiscoveryUrl:
-        'https://gbfs.partners.fifteen.eu/gbfs/2.2/landerneau/en/gbfs.json',
-    supportedVersions: [GbfsVersion.v2_2],
+        'https://gbfs.partners.fifteen.eu/gbfs/3.0/landerneau/en/gbfs.json',
+    supportedVersions: [GbfsVersion.v2_2, GbfsVersion.v2_3, GbfsVersion.v3_0],
   ),
   GbfsSystem(
     countryCode: 'FR',
@@ -6727,8 +6816,8 @@ const List<GbfsSystem> gbfsSystems = [
     systemId: 'twisto_velolib_caen',
     url: 'https://www.twisto.fr/se-deplacer/velo/velolib',
     autoDiscoveryUrl:
-        'https://gbfs.partners.fifteen.eu/gbfs/2.2/caen/en/gbfs.json',
-    supportedVersions: [GbfsVersion.v2_2],
+        'https://gbfs.partners.fifteen.eu/gbfs/3.0/caen/en/gbfs.json',
+    supportedVersions: [GbfsVersion.v2_2, GbfsVersion.v2_3, GbfsVersion.v3_0],
   ),
   GbfsSystem(
     countryCode: 'FR',
@@ -6818,8 +6907,9 @@ const List<GbfsSystem> gbfsSystems = [
     location: 'Épinal',
     systemId: 'vilvolt_epinal',
     url: 'https://vilvolt.fr/',
-    autoDiscoveryUrl: 'https://gbfs.partners.fifteen.eu/gbfs/epinal/gbfs.json',
-    supportedVersions: [GbfsVersion.v2_2],
+    autoDiscoveryUrl:
+        'https://gbfs.partners.fifteen.eu/gbfs/3.0/epinal/en/gbfs.json',
+    supportedVersions: [GbfsVersion.v2_2, GbfsVersion.v2_3, GbfsVersion.v3_0],
   ),
   GbfsSystem(
     countryCode: 'FR',
@@ -6827,8 +6917,9 @@ const List<GbfsSystem> gbfsSystems = [
     location: 'Vichy',
     systemId: 'vivelo',
     url: 'https://www.mobivie.fr/se-deplacer/vivelo/',
-    autoDiscoveryUrl: 'https://gbfs.partners.fifteen.eu/gbfs/vichy/gbfs.json',
-    supportedVersions: [GbfsVersion.v2_2],
+    autoDiscoveryUrl:
+        'https://gbfs.partners.fifteen.eu/gbfs/3.0/vichy/en/gbfs.json',
+    supportedVersions: [GbfsVersion.v2_2, GbfsVersion.v2_3, GbfsVersion.v3_0],
   ),
   GbfsSystem(
     countryCode: 'FR',
@@ -6858,6 +6949,16 @@ const List<GbfsSystem> gbfsSystems = [
     url: 'https://www.voi.com/',
     autoDiscoveryUrl:
         'https://api.voiapp.io/gbfs/fr/6bb6b5dc-1cda-4da7-9216-d3023a0bc54a/v2/336/gbfs.json',
+    supportedVersions: [GbfsVersion.v2_3],
+  ),
+  GbfsSystem(
+    countryCode: 'FR',
+    name: 'Voi Lyon',
+    location: 'Lyon',
+    systemId: 'voi_Lyon',
+    url: 'https://www.voi.com/',
+    autoDiscoveryUrl:
+        'https://api.voiapp.io/gbfs/fr/6bb6b5dc-1cda-4da7-9216-d3023a0bc54a/v2/814/gbfs.json',
     supportedVersions: [GbfsVersion.v2_3],
   ),
   GbfsSystem(
@@ -6965,8 +7066,8 @@ const List<GbfsSystem> gbfsSystems = [
     systemId: 'grand-est',
     url: 'https://www.fluo.grandest.fr/velo-fluo/',
     autoDiscoveryUrl:
-        'https://gbfs.partners.fifteen.eu/gbfs/2.2/velo-fluo/en/gbfs.json',
-    supportedVersions: [GbfsVersion.v2_2],
+        'https://gbfs.partners.fifteen.eu/gbfs/3.0/velo-fluo/en/gbfs.json',
+    supportedVersions: [GbfsVersion.v2_2, GbfsVersion.v2_3, GbfsVersion.v3_0],
   ),
   GbfsSystem(
     countryCode: 'FR',
@@ -6975,8 +7076,8 @@ const List<GbfsSystem> gbfsSystems = [
     systemId: 'velo_modalis_angouleme',
     url: 'https://velomodalis.fr/fr/',
     autoDiscoveryUrl:
-        'https://gbfs.partners.fifteen.eu/gbfs/2.2/angouleme/en/gbfs.json',
-    supportedVersions: [GbfsVersion.v2_2],
+        'https://gbfs.partners.fifteen.eu/gbfs/3.0/angouleme/en/gbfs.json',
+    supportedVersions: [GbfsVersion.v2_2, GbfsVersion.v2_3, GbfsVersion.v3_0],
   ),
   GbfsSystem(
     countryCode: 'FR',
@@ -6985,8 +7086,8 @@ const List<GbfsSystem> gbfsSystems = [
     systemId: 'velo-modalis',
     url: 'https://velomodalis.fr/',
     autoDiscoveryUrl:
-        'https://gbfs.partners.fifteen.eu/gbfs/2.2/velo-modalis/en/gbfs.json',
-    supportedVersions: [GbfsVersion.v2_2],
+        'https://gbfs.partners.fifteen.eu/gbfs/3.0/velo-modalis/en/gbfs.json',
+    supportedVersions: [GbfsVersion.v2_2, GbfsVersion.v2_3, GbfsVersion.v3_0],
   ),
   GbfsSystem(
     countryCode: 'FR',
@@ -6995,8 +7096,8 @@ const List<GbfsSystem> gbfsSystems = [
     systemId: 'modalis_royan',
     url: 'https://velomodalis.fr/',
     autoDiscoveryUrl:
-        'https://gbfs.partners.fifteen.eu/gbfs/2.2/modalis-royan/en/gbfs.json',
-    supportedVersions: [GbfsVersion.v2_2],
+        'https://gbfs.partners.fifteen.eu/gbfs/3.0/modalis-royan/en/gbfs.json',
+    supportedVersions: [GbfsVersion.v2_2, GbfsVersion.v2_3, GbfsVersion.v3_0],
   ),
   GbfsSystem(
     countryCode: 'FR',
@@ -7005,8 +7106,8 @@ const List<GbfsSystem> gbfsSystems = [
     systemId: 'velo-modalis-saintes',
     url: 'https://velomodalis.fr/fr/',
     autoDiscoveryUrl:
-        'https://gbfs.partners.fifteen.eu/gbfs/2.2/saintes/en/gbfs.json',
-    supportedVersions: [GbfsVersion.v2_2],
+        'https://gbfs.partners.fifteen.eu/gbfs/3.0/saintes/en/gbfs.json',
+    supportedVersions: [GbfsVersion.v2_2, GbfsVersion.v2_3, GbfsVersion.v3_0],
   ),
   GbfsSystem(
     countryCode: 'FR',
@@ -7024,8 +7125,8 @@ const List<GbfsSystem> gbfsSystems = [
     systemId: 'saintbrieuc',
     url: 'https://www.saintbrieuc-armor-agglo.bzh/velobaie',
     autoDiscoveryUrl:
-        'https://gbfs.partners.fifteen.eu/gbfs/2.2/saintbrieuc/en/gbfs.json',
-    supportedVersions: [GbfsVersion.v2_2],
+        'https://gbfs.partners.fifteen.eu/gbfs/3.0/saintbrieuc/en/gbfs.json',
+    supportedVersions: [GbfsVersion.v2_2, GbfsVersion.v2_3, GbfsVersion.v3_0],
   ),
   GbfsSystem(
     countryCode: 'FR',
@@ -7093,8 +7194,8 @@ const List<GbfsSystem> gbfsSystems = [
     systemId: 'velomagg_montpellier',
     url: 'https://www.tam-voyages.com/presentation/?rub_code=1&thm_id=24',
     autoDiscoveryUrl:
-        'https://gbfs.theta.fifteen.eu/gbfs/montpellier/gbfs.json',
-    supportedVersions: [GbfsVersion.v2_2],
+        'https://gbfs.theta.fifteen.eu/gbfs/3.0/montpellier/en/gbfs.json',
+    supportedVersions: [GbfsVersion.v2_2, GbfsVersion.v2_3, GbfsVersion.v3_0],
   ),
   GbfsSystem(
     countryCode: 'FR',
@@ -7103,8 +7204,8 @@ const List<GbfsSystem> gbfsSystems = [
     systemId: 'velomoove_pompey',
     url: 'https://velomoove.bassinpompey.fr',
     autoDiscoveryUrl:
-        'https://gbfs.partners.fifteen.eu/gbfs/2.2/pompey/en/gbfs.json',
-    supportedVersions: [GbfsVersion.v2_2],
+        'https://gbfs.partners.fifteen.eu/gbfs/3.0/pompey/en/gbfs.json',
+    supportedVersions: [GbfsVersion.v2_2, GbfsVersion.v2_3, GbfsVersion.v3_0],
   ),
   GbfsSystem(
     countryCode: 'FR',
@@ -7113,8 +7214,8 @@ const List<GbfsSystem> gbfsSystems = [
     systemId: 'velonecy60minutes_annecy',
     url: 'https://mobilites.grandannecy.fr/',
     autoDiscoveryUrl:
-        'https://gbfs.partners.fifteen.eu/gbfs/2.2/annecy/en/gbfs.json',
-    supportedVersions: [GbfsVersion.v2_2],
+        'https://gbfs.partners.fifteen.eu/gbfs/3.0/annecy/en/gbfs.json',
+    supportedVersions: [GbfsVersion.v2_2, GbfsVersion.v2_3, GbfsVersion.v3_0],
   ),
   GbfsSystem(
     countryCode: 'FR',
@@ -7122,8 +7223,9 @@ const List<GbfsSystem> gbfsSystems = [
     location: 'Avignon',
     systemId: 'velopop',
     url: 'https://velo-grandavignon.fr/fr/',
-    autoDiscoveryUrl: 'https://gbfs.partners.fifteen.eu/gbfs/avignon/gbfs.json',
-    supportedVersions: [GbfsVersion.v2_2],
+    autoDiscoveryUrl:
+        'https://gbfs.partners.fifteen.eu/gbfs/3.0/avignon/en/gbfs.json',
+    supportedVersions: [GbfsVersion.v2_2, GbfsVersion.v2_3, GbfsVersion.v3_0],
   ),
   GbfsSystem(
     countryCode: 'FR',
@@ -7143,8 +7245,8 @@ const List<GbfsSystem> gbfsSystems = [
     url:
         'https://www.bibus.fr/services/velozef-le-velo-assistance-electrique-en-libre-service',
     autoDiscoveryUrl:
-        'https://gbfs.partners.fifteen.eu/gbfs/2.2/brest/en/gbfs.json',
-    supportedVersions: [GbfsVersion.v2_2],
+        'https://gbfs.partners.fifteen.eu/gbfs/3.0/brest/en/gbfs.json',
+    supportedVersions: [GbfsVersion.v2_2, GbfsVersion.v2_3, GbfsVersion.v3_0],
   ),
   GbfsSystem(
     countryCode: 'FR',
@@ -8313,6 +8415,15 @@ const List<GbfsSystem> gbfsSystems = [
     supportedVersions: [GbfsVersion.v2_3],
   ),
   GbfsSystem(
+    countryCode: 'JP',
+    name: 'SoraGo',
+    location: 'Japan',
+    systemId: 'sorago',
+    url: 'https://sorago.jp/',
+    autoDiscoveryUrl: 'https://api.sorago.jp/gbfs/gbfs.json',
+    supportedVersions: [GbfsVersion.v2_3],
+  ),
+  GbfsSystem(
     countryCode: 'LI',
     name: 'Donkey Republic Liechtenstein',
     location: 'Liechtenstein',
@@ -9475,6 +9586,16 @@ const List<GbfsSystem> gbfsSystems = [
   ),
   GbfsSystem(
     countryCode: 'NO',
+    name: 'Ryde Bergen',
+    location: 'Bergen',
+    systemId: 'rydebergen',
+    url: 'https://www.ryde-technology.com/',
+    autoDiscoveryUrl:
+        'https://api.entur.io/mobility/v2/gbfs/v3/rydebergen/gbfs',
+    supportedVersions: [GbfsVersion.v2_3, GbfsVersion.v3_0],
+  ),
+  GbfsSystem(
+    countryCode: 'NO',
     name: 'Ryde Bodo',
     location: 'Bodo',
     systemId: 'rydebodo',
@@ -9742,7 +9863,7 @@ const List<GbfsSystem> gbfsSystems = [
     systemId: 'flamingo_auckland',
     url: 'https://rideflamingo.com',
     autoDiscoveryUrl: 'https://data.rideflamingo.com/gbfs/3/auckland/gbfs.json',
-    supportedVersions: [GbfsVersion.v2_3, GbfsVersion.v3_0],
+    supportedVersions: [GbfsVersion.v2_3, GbfsVersion.v3_1],
   ),
   GbfsSystem(
     countryCode: 'NZ',
@@ -9752,7 +9873,7 @@ const List<GbfsSystem> gbfsSystems = [
     url: 'https://rideflamingo.com',
     autoDiscoveryUrl:
         'https://data.rideflamingo.com/gbfs/3/christchurch/gbfs.json',
-    supportedVersions: [GbfsVersion.v2_3, GbfsVersion.v3_0],
+    supportedVersions: [GbfsVersion.v2_3, GbfsVersion.v3_1],
   ),
   GbfsSystem(
     countryCode: 'NZ',
@@ -9761,7 +9882,7 @@ const List<GbfsSystem> gbfsSystems = [
     systemId: 'flamingo_dunedin',
     url: 'https://rideflamingo.com',
     autoDiscoveryUrl: 'https://data.rideflamingo.com/gbfs/3/dunedin/gbfs.json',
-    supportedVersions: [GbfsVersion.v2_3, GbfsVersion.v3_0],
+    supportedVersions: [GbfsVersion.v2_3, GbfsVersion.v3_1],
   ),
   GbfsSystem(
     countryCode: 'NZ',
@@ -9771,7 +9892,7 @@ const List<GbfsSystem> gbfsSystems = [
     url: 'https://rideflamingo.com',
     autoDiscoveryUrl:
         'https://data.rideflamingo.com/gbfs/3/palmerston-north/gbfs.json',
-    supportedVersions: [GbfsVersion.v2_3, GbfsVersion.v3_0],
+    supportedVersions: [GbfsVersion.v2_3, GbfsVersion.v3_1],
   ),
   GbfsSystem(
     countryCode: 'NZ',
@@ -9780,7 +9901,7 @@ const List<GbfsSystem> gbfsSystems = [
     systemId: 'flamingo_porirua',
     url: 'https://rideflamingo.com',
     autoDiscoveryUrl: 'https://data.rideflamingo.com/gbfs/3/porirua/gbfs.json',
-    supportedVersions: [GbfsVersion.v2_3, GbfsVersion.v3_0],
+    supportedVersions: [GbfsVersion.v2_3, GbfsVersion.v3_1],
   ),
   GbfsSystem(
     countryCode: 'NZ',
@@ -9789,7 +9910,7 @@ const List<GbfsSystem> gbfsSystems = [
     systemId: 'flamingo_tauranga',
     url: 'https://rideflamingo.com',
     autoDiscoveryUrl: 'https://data.rideflamingo.com/gbfs/3/tauranga/gbfs.json',
-    supportedVersions: [GbfsVersion.v2_3, GbfsVersion.v3_0],
+    supportedVersions: [GbfsVersion.v2_3, GbfsVersion.v3_1],
   ),
   GbfsSystem(
     countryCode: 'NZ',
@@ -9799,7 +9920,7 @@ const List<GbfsSystem> gbfsSystems = [
     url: 'https://rideflamingo.com',
     autoDiscoveryUrl:
         'https://data.rideflamingo.com/gbfs/3/waimakariri/gbfs.json',
-    supportedVersions: [GbfsVersion.v2_3, GbfsVersion.v3_0],
+    supportedVersions: [GbfsVersion.v2_3, GbfsVersion.v3_1],
   ),
   GbfsSystem(
     countryCode: 'NZ',
@@ -9809,7 +9930,7 @@ const List<GbfsSystem> gbfsSystems = [
     url: 'https://rideflamingo.com',
     autoDiscoveryUrl:
         'https://data.rideflamingo.com/gbfs/3/wellington/gbfs.json',
-    supportedVersions: [GbfsVersion.v2_3, GbfsVersion.v3_0],
+    supportedVersions: [GbfsVersion.v2_3, GbfsVersion.v3_1],
   ),
   GbfsSystem(
     countryCode: 'NZ',
@@ -11126,6 +11247,24 @@ const List<GbfsSystem> gbfsSystems = [
     url: 'https://explorebikeshare.bcycle.com',
     autoDiscoveryUrl: 'https://gbfs.bcycle.com/bcycle_memphis/gbfs.json',
     supportedVersions: [GbfsVersion.v1_1],
+  ),
+  GbfsSystem(
+    countryCode: 'US',
+    name: 'GCOO Alexandria',
+    location: 'Alexandria, VA',
+    systemId: 'gcoo-alexandria',
+    url: 'https://gcoo.io',
+    autoDiscoveryUrl: 'https://us.gbfs.gbike.io/alexandria/v3.0/gbfs.json',
+    supportedVersions: [GbfsVersion.v3_0],
+  ),
+  GbfsSystem(
+    countryCode: 'US',
+    name: 'GCOO Arlington',
+    location: 'Arlington, VA',
+    systemId: 'gcoo-arlington',
+    url: 'https://gcoo.io',
+    autoDiscoveryUrl: 'https://us.gbfs.gbike.io/arlington/v3.0/gbfs.json',
+    supportedVersions: [GbfsVersion.v3_0],
   ),
   GbfsSystem(
     countryCode: 'US',

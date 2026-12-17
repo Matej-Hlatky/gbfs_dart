@@ -42,8 +42,8 @@ GbfsFeed<T> decodeFeed<T>(
 ///    the field, so its absence *is* the signal.
 /// 2. A version this package models is used directly.
 /// 3. Otherwise, a release-candidate suffix is stripped and, if the major version
-///    is one we know, the newest known member of that major is used. A `3.1-RC3`
-///    feed decodes under 3.0 rules, which is right far more often than it is
+///    is one we know, the newest known member of that major is used. A `3.3-RC1`
+///    feed decodes under 3.2 rules, which is right far more often than it is
 ///    wrong, and [GbfsFeed.declaredVersion] preserves what was actually claimed.
 /// 4. Anything else throws [GbfsUnsupportedVersionException].
 ///

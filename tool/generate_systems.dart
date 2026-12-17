@@ -171,7 +171,14 @@ Future<void> _fetchCsv() async {
   }
 }
 
+/// Matches a release-candidate suffix such as `-RC` or `-RC3`.
+final _rcSuffix = RegExp(r'-RC\d*$', caseSensitive: false);
+
 /// Parses the `Supported Versions` cell, sorted ascending and deduplicated.
+///
+/// A release-candidate token (`3.2-RC`, `3.2-RC1`) is read as the release it
+/// precedes, so it still has to name a modelled member: an RC of a minor
+/// [GbfsVersion] lacks aborts the build like any other unknown version.
 ///
 /// Throws a [FormatException] carrying the offending token if the catalog
 /// names a version [GbfsVersion] does not cover.
@@ -181,7 +188,7 @@ List<GbfsVersion> _versionsOf(_Row row) {
           .split(';')
           .map((v) => v.trim())
           .where((v) => v.isNotEmpty)
-          .map(GbfsVersion.parse)
+          .map((v) => GbfsVersion.parse(v.replaceFirst(_rcSuffix, '')))
           .toSet()
           .toList()
         ..sort();

@@ -434,7 +434,7 @@ when GBFS ships a release we have not added, regeneration fails with the
 offending system named and leaves `systems.g.dart` untouched:
 
 ```
-System "fake_future" declares GBFS version "3.1", which GbfsVersion does not know.
+System "fake_future" declares GBFS version "3.3", which GbfsVersion does not know.
 Add it to lib/src/gbfs_version.dart, then regenerate.
 ```
 

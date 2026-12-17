@@ -537,13 +537,13 @@ void main() {
       );
     });
 
-    test('a 3.1-RC feed still decodes, under 3.0 rules', () async {
+    test('a 3.3-RC feed still decodes, under 3.2 rules', () async {
       // Forward compatibility: an unmodelled minor of a known major is decoded
       // rather than rejected.
       final client = GbfsClient(
         httpClient: routing({
           'rc.test/gbfs.json':
-              () => discoveryBody('rc', {'vehicle_status'}, version: '3.1-RC3'),
+              () => discoveryBody('rc', {'vehicle_status'}, version: '3.3-RC1'),
           'rc.test/vehicle_status':
               () => envelope({
                 'vehicles': [
@@ -555,14 +555,14 @@ void main() {
                     'is_disabled': false,
                   },
                 ],
-              }, version: '3.1-RC3'),
+              }, version: '3.3-RC1'),
         }),
       );
       addTearDown(client.close);
 
       final feed = await client.discovery(system('rc'));
-      expect(feed.version, GbfsVersion.v3_0);
-      expect(feed.declaredVersion, '3.1-RC3');
+      expect(feed.version, GbfsVersion.v3_2);
+      expect(feed.declaredVersion, '3.3-RC1');
       expect(feed.isExactVersion, isFalse);
 
       final result = await client.availability(

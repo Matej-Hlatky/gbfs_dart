@@ -67,7 +67,7 @@ final class GbfsFeedFormatException extends GbfsException {
 /// The feed announced a GBFS version this package cannot decode.
 ///
 /// Only thrown when the declared version cannot be mapped onto known decoding
-/// rules at all. A future patch release of a known major — `3.1-RC3`, say — is
+/// rules at all. A future patch release of a known major — `3.3-RC1`, say — is
 /// decoded with that major's newest known rules instead, and recorded on the
 /// feed's `declaredVersion`.
 final class GbfsUnsupportedVersionException extends GbfsException {

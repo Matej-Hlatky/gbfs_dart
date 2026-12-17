@@ -22,9 +22,9 @@ void main() {
       // The point of parse over a sentinel: a GBFS release we have not
       // modelled must stop the build rather than be silently absorbed.
       expect(
-        () => GbfsVersion.parse('3.1'),
+        () => GbfsVersion.parse('3.3'),
         throwsA(
-          isA<FormatException>().having((e) => e.source, 'source', '3.1'),
+          isA<FormatException>().having((e) => e.source, 'source', '3.3'),
         ),
       );
       expect(() => GbfsVersion.parse('2.9'), throwsFormatException);
@@ -42,7 +42,7 @@ void main() {
     });
 
     test('carries the offending input as the exception source', () {
-      for (final input in ['3.1', 'abc', '1.0.0']) {
+      for (final input in ['3.3', 'abc', '1.0.0']) {
         expect(
           () => GbfsVersion.parse(input),
           throwsA(
